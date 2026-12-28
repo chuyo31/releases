@@ -3,9 +3,9 @@
   "version": "0.1.28",
   "releaseDate": "2026-12-28",
   "downloadUrl": "https://github.com/chuyo31/releases/releases/download/mrs-suite-v0.1.28/MRS-Suite-Setup-0.1.28.exe",
-  "sha256": "56036ffd26c6b0eaec882b2bb0e8a8397ecbc31e8c89f57217ff643e3ecc4d33",
+  "sha256": "89cba7e34bee5b720d9ebbd63cca5e53d39326f978e48128f7e63b45d2b06488",
   "requirements": "Windows 10 / 11 (64-bit)",
-  "notes": "chore: bump version a 0.1.28\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\n",
+  "notes": "v0.1.28\n\n- Ventas y Fast Food: ahora se puede cambiar el precio de un producto ya\n  añadido al ticket pulsando sobre su precio. Solo afecta a esa venta: el\n  precio del catálogo no cambia.\n- Ventas: los artículos escritos a mano entran con el 21% de IVA incluido,\n  así el precio que pones es el total. También puedes elegir 10% o 4%\n  incluido, o sumar el IVA al precio.\n- Corregido: si cambiabas a mano el precio del envío en el ticket, se\n  facturaba el importe original.\n",
   "hasPortable": true,
   "previousReleases": [
     {
@@ -28,5 +28,5 @@
     }
   ],
   "portableDownloadUrl": "https://github.com/chuyo31/releases/releases/download/mrs-suite-v0.1.28/MRS-Suite-Portable-0.1.28.exe",
-  "portableSha256": "614593d33c7e8bb0b6f1efed912b89157e65b8f23233240d61e9328bbbee2b0d"
+  "portableSha256": "8d333c7e3e33a4ead7dd2755d76d438c8294b918d51b3f59fab254e77d1d4521"
 }
