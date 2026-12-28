@@ -1,13 +1,19 @@
 {
   "name": "PCPI Retro Minimals",
-  "version": "0.0.7",
-  "releaseDate": "2026-12-27",
-  "downloadUrl": "https://github.com/chuyo31/releases/releases/download/pcpi-retro-v0.0.7/PCPI-Retro-Minimals-Setup-0.0.7.exe",
-  "sha256": "bae3d6f46dc71fc22b7f72a85259908581769fa184e01d3245e47ba180f3bd08",
+  "version": "0.0.8",
+  "releaseDate": "2026-12-28",
+  "downloadUrl": "https://github.com/chuyo31/releases/releases/download/pcpi-retro-v0.0.8/PCPI-Retro-Minimals-Setup-0.0.8.exe",
+  "sha256": "9c8c91acba00f5f98981738f842403dd8f3e86faf58bf96b542553e328ae47cc",
   "requirements": "Windows 10 / 11 (64-bit) · se ejecuta como administrador automaticamente",
-  "notes": "0.0.7: reintentos automaticos (hasta 3) en instalaciones con fallo transitorio de winget (descarga fallida, hash de manifiesto desfasado, instalacion en curso), con resumen final de los programas que no se pudieron instalar. Se quita el efecto CRT. Nueva categoria 'Arte Digital' y programas de la suite ArtCraft (getartcraft.com) repartidos segun su funcion: PhotoCraft/LightCraft en Editar Fotos, VectorCraft/TextureCraft/MaterialCraft/FigCraft en Arte Digital, FilmCraft/EffectCraft en Editar Videos, WordCraft/GridCraft/DeckCraft/PdfCraft en Ofimatica, SoundCraft en Multimedia. Cada programa tiene ahora una descripcion breve, visible en la consola al marcarlo o desmarcarlo en la lista. Codigo fuente: https://github.com/chuyo31/pcpi-retro-minimals",
+  "notes": "0.0.8: nuevas categorias Desarrollo y Acceso Remoto (VS Code, Notepad++, Git, GitHub Desktop, Docker Desktop, AnyDesk, Tailscale y similares). FileZilla, que no esta en winget, se instala desde el paquete de Chocolatey comprobando la firma digital del instalador oficial. Corregida la interpretacion de los codigos de error de winget. Un programa que sale en varias pestanas se marca e instala una sola vez, y MARCAR PESTANA solo marca la pestana visible. Codigo fuente: https://github.com/chuyo31/pcpi-retro-minimals",
   "hasPortable": true,
   "previousReleases": [
+    {
+      "version": "0.0.7",
+      "releaseDate": "2026-12-27",
+      "downloadUrl": "https://github.com/chuyo31/releases/releases/download/pcpi-retro-v0.0.7/PCPI-Retro-Minimals-Setup-0.0.7.exe",
+      "sha256": "bae3d6f46dc71fc22b7f72a85259908581769fa184e01d3245e47ba180f3bd08"
+    },
     {
       "version": "0.0.6",
       "releaseDate": "2026-11-07",
@@ -27,6 +33,6 @@
       "sha256": "cf86fac54b34c34fd333132c2d1a864035b51b3db27418dd8c3c81f5fd394c1b"
     }
   ],
-  "portableDownloadUrl": "https://github.com/chuyo31/releases/releases/download/pcpi-retro-v0.0.7/PCPI-Retro-Minimals-Portable-0.0.7.exe",
-  "portableSha256": "bae3d6f46dc71fc22b7f72a85259908581769fa184e01d3245e47ba180f3bd08"
+  "portableDownloadUrl": "https://github.com/chuyo31/releases/releases/download/pcpi-retro-v0.0.8/PCPI-Retro-Minimals-Portable-0.0.8.exe",
+  "portableSha256": "9c8c91acba00f5f98981738f842403dd8f3e86faf58bf96b542553e328ae47cc"
 }
