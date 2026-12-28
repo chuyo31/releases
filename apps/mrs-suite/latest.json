@@ -1,13 +1,19 @@
 {
   "name": "MRS Suite",
-  "version": "0.1.27",
-  "releaseDate": "2026-08-31",
-  "downloadUrl": "https://github.com/chuyo31/releases/releases/download/mrs-suite-v0.1.27/MRS-Suite-Setup-0.1.27.exe",
-  "sha256": "8ac68cdb828b91eaec750f5d4939a4ae240da0da887efc376ef518f0ba901fd9",
+  "version": "0.1.28",
+  "releaseDate": "2026-12-28",
+  "downloadUrl": "https://github.com/chuyo31/releases/releases/download/mrs-suite-v0.1.28/MRS-Suite-Setup-0.1.28.exe",
+  "sha256": "56036ffd26c6b0eaec882b2bb0e8a8397ecbc31e8c89f57217ff643e3ecc4d33",
   "requirements": "Windows 10 / 11 (64-bit)",
-  "notes": "feat: exportar reparaciones a JSON (clientes, estados e historial) + doc hub\n\nNuevo botón \"Exportar\" en Reparaciones: vuelca todas las reparaciones del\nmódulo junto con la ficha completa de cada cliente vinculado y el\nhistorial de cambios de estado, a un JSON elegido por el usuario. Pensado\npara alimentar la importación en OT (Orden de Trabajo), preservando el id\noriginal de cada reparación/cliente y el estado tal cual (sin traducir).\nSolo lectura sobre la base de datos existente.\n\nDocumentación del hub de releases actualizada (sección de identidad\nvisual, ya existente sin comitear).\n\nchore: bump version a 0.1.27\n",
+  "notes": "chore: bump version a 0.1.28\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\n",
   "hasPortable": true,
   "previousReleases": [
+    {
+      "version": "0.1.27",
+      "releaseDate": "2026-08-31",
+      "downloadUrl": "https://github.com/chuyo31/releases/releases/download/mrs-suite-v0.1.27/MRS-Suite-Setup-0.1.27.exe",
+      "sha256": "8ac68cdb828b91eaec750f5d4939a4ae240da0da887efc376ef518f0ba901fd9"
+    },
     {
       "version": "0.1.26",
       "releaseDate": "2026-08-15",
@@ -21,6 +27,6 @@
       "sha256": "a6d8408414b42caaad0427855c81bd9569fab6d7ca9b99eb238ea707279dd218"
     }
   ],
-  "portableDownloadUrl": "https://github.com/chuyo31/releases/releases/download/mrs-suite-v0.1.27/MRS-Suite-Portable-0.1.27.exe",
-  "portableSha256": "4e2f59e58a4d200c99fb574101ca112da2c413584bcf24f1e78f00f6e40bfd4a"
+  "portableDownloadUrl": "https://github.com/chuyo31/releases/releases/download/mrs-suite-v0.1.28/MRS-Suite-Portable-0.1.28.exe",
+  "portableSha256": "614593d33c7e8bb0b6f1efed912b89157e65b8f23233240d61e9328bbbee2b0d"
 }
